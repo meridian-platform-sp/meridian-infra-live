@@ -13,3 +13,5 @@ override.tf.json
 *_override.tf.json
 .tfstate
 *.tfstate
+.terraform.tfstate.lock.info
+
