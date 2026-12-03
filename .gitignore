@@ -1,17 +1,24 @@
+# Local Terraform cache (provider plugins, downloaded modules)
 .terraform/
-terraform.tfstate
-terraform.tfstate.backup
-terraform.tfstate.*.backup
+
+# State: NEVER commit. Can contain secrets in plain text.
+*.tfstate
+*.tfstate.*
+
+# Saved plan files (also contain sensitive values)
 tfplan
+*.tfplan
+
+# Crash logs
 crash.log
 crash.*.log
+
+# Variable files that may hold secrets
 *.tfvars
 *.tfvars.json
+
+# Local override files (developer-specific, never shared)
 override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
-.tfstate
-*.tfstate
-.terraform.tfstate.lock.info
-
