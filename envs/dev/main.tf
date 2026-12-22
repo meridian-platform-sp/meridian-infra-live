@@ -5,3 +5,13 @@ module "network" {
   cidr_block = "10.10.0.0/16"
   az_count   = 2
 }
+
+module "app" {
+  source = "git::https://github.com/meridian-platform-sp/meridian-terraform-modules.git//modules/app?ref=v1.1.0"
+  count  = var.app_enabled ? 1 : 0
+
+  name               = "meridian-dev"
+  vpc_id             = module.network.vpc_id
+  public_subnet_ids  = module.network.public_subnet_ids
+  private_subnet_ids = module.network.private_subnet_ids
+}
