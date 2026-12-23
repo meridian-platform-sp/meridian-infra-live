@@ -3,3 +3,9 @@ variable "app_enabled" {
   type        = bool
   default     = false
 }
+
+variable "database_enabled" {
+  description = "Turn the database on. Off by default because it costs money while running"
+  type        = bool
+  default     = false
+}

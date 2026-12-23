@@ -13,3 +13,11 @@ output "private_subnet_ids" {
 output "app_url" {
   value = one(module.app[*].url)
 }
+
+output "database_address" {
+  value = one(module.database[*].address)
+}
+
+output "database_secret_arn" {
+  value = one(module.database[*].secret_arn)
+}
